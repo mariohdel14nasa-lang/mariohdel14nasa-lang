@@ -1,0 +1,26 @@
+{
+  "languages": [
+    "HTML",
+    "Kotlin",
+    "Python",
+    "Jupyter Botebook",
+    "Rust"
+  ],
+  "longBio": "Alguien con mucho tiempo libre y ganas de experimentar con entornos Linux, personalización GNOME / LibAdwaita, código abierto y herramientas minimalistas.",
+  "pinnedRepos": [
+    {
+      "name": "nombre-del-repo-1",
+      "description": "Descripción corta y clara del proyecto.",
+      "language": "Python",
+      "stars": 12,
+      "url": "https://github.com/mariohdel14nasa-lang/nombre-del-repo-1"
+    },
+    {
+      "name": "nombre-del-repo-2",
+      "description": "Otro repositorio fijado que quieras destacar.",
+      "language": "HTML",
+      "stars": 5,
+      "url": "https://github.com/mariohdel14nasa-lang/nombre-del-repo-2"
+    }
+  ]
+}
